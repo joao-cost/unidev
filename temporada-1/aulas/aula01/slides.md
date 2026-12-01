@@ -208,7 +208,7 @@ int main() {
 
 ## 🏋️ Sua vez (Linguagem C)
 
-Agora no seu [Dev-C++](../../programas/config_ambiente.md), vamos repetir os passos:
+Agora no seu [Dev-C++](../../../programas/config_ambiente.md), vamos repetir os passos:
 1. Implemente o código de **"Fazer um Café"** (utilize `printf` para os passos e um `if` para perguntar se quer açúcar).
 2. **Desafio Final:** Crie um programa que:
    - Peça dois números inteiros.

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNIDEV | Interação Promotora e treino de pitch</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0f19;--panel:#171e30;--text:#f4f6ff;--muted:#c2cada;--cyan:#1ab6e8;--purple:#6c5ce7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:clamp(18px,2.2vw,31px)/1.4 system-ui,sans-serif}main,nav{width:min(90vw,1130px);margin:auto}main{min-height:calc(100svh - 72px);display:grid;align-items:center}section{padding:2rem 0}section[hidden]{display:none}h1,h2{line-height:1.04;letter-spacing:-.045em;margin:0 0 .3em}h1{font-size:clamp(44px,7vw,100px);max-width:15ch}h2{font-size:clamp(36px,5.5vw,73px)}p,li{margin:0 0 .6em}.tag{color:var(--cyan);font-size:.66em;letter-spacing:.12em;font-weight:800}.note{background:var(--panel);border-left:4px solid var(--purple);padding:14px 18px;color:var(--muted)}nav{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--purple);padding:.4em 0;font-size:.77em}button{font:inherit;color:var(--text);background:var(--panel);border:1px solid #8c82ed;border-radius:7px;padding:5px 11px;cursor:pointer}button:disabled{opacity:.45}button:focus-visible{outline:3px solid var(--cyan)}
+</style></head>
+<body>
+<main>
+<section><p class="tag">UNIDEV · TEMPORADA 2 · ENCONTRO 1</p><h1>Interação Promotora e treino de pitch</h1><p>Praticar uma apresentação curta com a ajuda de um colega.</p><p class="note">Roteiro de apoio. Data registrada como 19/11/2026, a confirmar.</p></section>
+<section hidden><p class="tag">PRÁTICA EM DUPLAS</p><h2>Explica tua ideia</h2><ol><li>Em até um minuto, apresenta o problema, a solução e pra quem ela serve.</li><li>Quem escuta diz com as próprias palavras o que entendeu.</li><li>Dá uma sugestão concreta e troca de papel.</li></ol></section>
+<section hidden><p class="tag">SEGUNDA RODADA</p><h2>Refaz com o feedback</h2><p>Escolhe um ponto pra melhorar e faz o pitch de novo. No final, conta qual sugestão do colega ajudou e por quê.</p></section>
+</main>
+<nav aria-label="Navegação dos slides"><span id="position" aria-live="polite"></span><div><button type="button" id="prev" aria-label="Slide anterior">←</button> <button type="button" id="next" aria-label="Próximo slide">→</button></div></nav>
+<script>
+const slides = [...document.querySelectorAll('main > section')];
+const previous = document.querySelector('#prev');
+const next = document.querySelector('#next');
+const position = document.querySelector('#position');
+let current = 0;
+function show(index) {
+  current = Math.max(0, Math.min(index, slides.length - 1));
+  slides.forEach((slide, i) => { slide.hidden = i !== current; });
+  previous.disabled = current === 0;
+  next.disabled = current === slides.length - 1;
+  position.textContent = (current + 1) + ' / ' + slides.length + ' · Setas para navegar';
+}
+previous.addEventListener('click', () => show(current - 1));
+next.addEventListener('click', () => show(current + 1));
+document.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    show(current + (event.key === 'ArrowRight' ? 1 : -1));
+  }
+});
+show(0);
+</script>
+</body></html>

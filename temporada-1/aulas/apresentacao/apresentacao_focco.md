@@ -47,7 +47,7 @@ Vamos quebrar o gelo! Prepare-se para compartilhar brevemente:
 
 ### 🏁 Próximos Passos
 *   Entrar no grupo oficial do WhatsApp.
-*   Conhecer a nossa [Trilha de Aprendizagem](../../TRILHA_C.md).
+*   Conhecer a nossa [Trilha de Aprendizagem](../../README.md).
 *   Preparar o ambiente para a **Aula 1**.
 
 > *"Sozinhos vamos mais rápido, juntos vamos mais longe."* 🚀
