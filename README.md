@@ -1,61 +1,43 @@
-# UNIDEV - Unindo Desenvolvedores 🚀
+# UNIDEV — Unindo Desenvolvedores
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="identidade-visual/svg/unidev-assinatura-fundo-escuro.svg">
-    <img src="identidade-visual/svg/unidev-assinatura-fundo-claro.svg" alt="UNIDEV — Unindo Desenvolvedores" width="440">
-  </picture>
-</p>
+A **UNIDEV** é uma célula de aprendizagem cooperativa de programação do **Programa FOCCO**, na **UNEMAT Sinop**. Nos encontros, estudantes aprendem em conjunto, revisam o trabalho uns dos outros e aplicam o que aprenderam em exercícios, oficinas e mini projetos.
 
----
+**Articulador da célula:** João Vitor Costa
+
+## Cronograma
+
+**Último encontro de 2026 · quarta-feira, 2 de dezembro, das 17h às 19h.** Vamos apresentar os resultados dos mini projetos e encerrar a temporada com uma confraternização. O local será informado no grupo.
+
+## Como participar
+
+Entre no grupo da UNIDEV para acompanhar os avisos sobre local, datas e materiais dos encontros. [Grupo da UNIDEV no WhatsApp](https://chat.whatsapp.com/LVwI3HiMFCT2e9khOhGhqY)
+
+## Comece por aqui
+
+Escolha uma temporada para acessar os materiais. Para praticar os exercícios em C, consulte o [guia de configuração do ambiente](programas/config_ambiente.md).
+
+## Temporadas
+
+| Temporada | Período | Atividades e materiais |
+| --- | --- | --- |
+| [Temporada 1 · Fundamentos de programação com C](temporada-1/README.md) | Fevereiro a abril de 2026 | Trilha de lógica e programação em C com aulas, exercícios e proposta de projeto final. |
+| [Temporada 2 · Retorno da UNIDEV](temporada-2/README.md) | Novembro a dezembro de 2026 | Cinco encontros com Interação Promotora e treino de pitch, oficinas de currículo e LinkedIn, publicação no GitHub Pages e apresentação dos mini projetos no encerramento. |
+
+## Tópicos já abordados
+
+- Lógica de programação, algoritmos e fundamentos de C
+- Variáveis, operadores, condicionais e estruturas de repetição
+- Vetores, strings, matrizes e funções
+- Atividades em dupla, Interação Promotora e treinamento de pitch
+- Currículo para uma vaga real e revisão em dupla
+- Perfil no LinkedIn e planejamento de um post técnico sobre um mini projeto
+- Publicação de um projeto web no GitHub Pages
 
 ## Identidade visual
 
-Baixe a logo, o avatar e os arquivos editáveis na [identidade visual da UNIDEV](identidade-visual/README.md).
+A [biblioteca de identidade visual da UNIDEV](identidade-visual/README.md) reúne a marca, o avatar do grupo e as versões em PNG e SVG editável.
 
-## 📖 Sobre a Célula
-A **UNIDEV** é uma célula de estudos voltada ao aprendizado de **programação, lógica e fundamentos de desenvolvimento**, formando uma comunidade sólida de alunos que aprendem, praticam e evoluem juntos.
-
-## 👤 Articulador
-* **João Vitor Costa**
-
-## 🗓️ Cronograma e Localização
-Os nossos encontros presenciais acontecem semanalmente:
-
-- **📅 Dia:** Quinta-feira
-- **⏰ Horário:** 17:00 às 19:00
-- **📍 Local:** Sala C7 - Imperial
-
-## 🤝 Como Participar?
-Se você quer aprender, trocar conhecimentos e crescer na área de desenvolvimento, junte-se a nós!
-
-> [!TIP]
-> **Entre no nosso grupo do WhatsApp** para ficar por dentro de todos os avisos, materiais de estudo e discussões:  
-> [👉 Clique aqui para entrar no grupo](https://chat.whatsapp.com/LVwI3HiMFCT2e9khOhGhqY)
-
----
-
-### 🎓 Comece por aqui
-- **[Apresentação da Célula e Programa FOCCO](temporada-1/aulas/apresentacao/apresentacao_focco.md)**
-- **[Configuração do Ambiente (Dev-C++ Portable)](programas/config_ambiente.md)**
-
----
-
-### Temporadas da UNIDEV
-
-- **[Temporada 1 · Fundamentos com C](temporada-1/README.md)** — trilha de programação e exercícios.
-- **[Temporada 2 · Retorno de 2026](temporada-2/README.md)** — cinco encontros do retorno, com os slides reunidos numa pasta.
-
----
-
-### 🛠️ Tópicos Abordados
-- Lógica de Programação e Algoritmos
-- Estrutura de Dados e Fundamentos
-- Programação Web e Software
-- Pair Programming e Projetos Práticos
-
----
-
-<p align="center">
-  <i>"Unindo desenvolvedores, transformando o futuro."</i>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="identidade-visual/svg/unidev-assinatura-fundo-escuro.svg">
+  <img src="identidade-visual/svg/unidev-assinatura-fundo-claro.svg" alt="UNIDEV — Unindo Desenvolvedores" width="440">
+</picture>
