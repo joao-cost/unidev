@@ -41,9 +41,10 @@ Se você quer aprender, trocar conhecimentos e crescer na área de desenvolvimen
 
 ---
 
-### Oficina de carreira
-- [Currículo para uma vaga real — slides em HTML (26/11/2026)](aulas/carreira/aula-curriculo.html)
-- [Primeiro post no LinkedIn — slides e sorteador (27/11/2026)](aulas/carreira/unidev-linkedin.html)
+### Temporadas da UNIDEV
+
+- **[Temporada 1 · Fundamentos com C](TRILHA_C.md)** — trilha de programação e exercícios.
+- **[Temporada 2 · Retorno de 2026](temporadas/02-retorno-2026/README.md)** — quatro encontros de 26/11 a 02/12, com os slides reunidos numa pasta.
 
 ---
 
@@ -52,12 +53,6 @@ Se você quer aprender, trocar conhecimentos e crescer na área de desenvolvimen
 - Estrutura de Dados e Fundamentos
 - Programação Web e Software
 - Pair Programming e Projetos Práticos
-
----
-
-### 🛤️ Trilhas de Aprendizado
-Para planejar seus estudos, confira nossas trilhas disponíveis:
-👉 **[Trilha 01: Fundamentos com Linguagem C](TRILHA_C.md)**
 
 ---
 

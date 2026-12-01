@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UNIDEV | Oficina de GitHub Pages</title>
+<style>
+:root{color-scheme:dark;--b:#101b2b;--p:#1e2d42;--t:#f1f5f9;--m:#bfd1e1;--g:#d8fa72}
+*{box-sizing:border-box}body{margin:0;background:var(--b);color:var(--t);font:clamp(18px,1.75vw,27px)/1.38 system-ui,sans-serif}main,nav{width:min(91vw,1200px);margin:auto}main{display:grid;align-items:center;min-height:calc(100svh - 64px)}section{padding:26px 0}[hidden]{display:none!important}h1,h2,h3,p{margin:0 0 .55em}h1,h2{line-height:1.02;letter-spacing:-.045em}h1{font-size:clamp(44px,8vw,105px);max-width:13ch}h2{font-size:clamp(34px,5.2vw,68px)}h3{font-size:1.05em}strong,h3,a,.tag{color:var(--g)}.tag{font-size:.68em;font-weight:850;letter-spacing:.12em}.lead{color:var(--m);max-width:48ch}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.panel{padding:14px 18px;border-radius:12px;background:var(--p)}.panel :last-child{margin-bottom:0}ul,ol{padding-left:1.2em;margin:.45em 0}li+li{margin-top:.35em}code{font-size:.86em;overflow-wrap:anywhere}nav{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #586a80;padding:8px 0 12px;font-size:.74em}button{font:inherit;padding:6px 12px;background:var(--p);border:1px solid #8595a9;border-radius:8px;color:var(--t);cursor:pointer}button:disabled{opacity:.45}button:focus-visible,a:focus-visible{outline:3px solid var(--g);outline-offset:3px}.hint{font-size:.85em;color:var(--m)}@media(max-width:680px){.grid{grid-template-columns:1fr}main{min-height:0}}
+</style>
+</head>
+<body>
+<main>
+<section>
+<p class="tag">UNIDEV / FOCCO · TERÇA, 01/12/2026</p>
+<h1>Do <strong>index.html</strong> ao link público</h1>
+<p class="lead">Publicar no GitHub Pages, testar o projeto de um colega e levar o link da demo pra quarta.</p>
+</section>
+<section hidden>
+<p class="tag">ANTES DO DEPLOY</p>
+<h2>O que vai no repositório?</h2>
+<div class="grid">
+<div class="panel"><h3>Um repo público por projeto</h3><p>Se for em grupo, uma pessoa publica e todo mundo usa o mesmo link. O projeto de demonstração é o sorteador de grupos.</p></div>
+<div class="panel"><h3>Arquivos na raiz da main</h3><p><code>index.html</code>, <code>style.css</code>, <code>script.js</code> e imagens, se houver. Usa caminhos relativos como <code>./style.css</code>.</p></div>
+</div>
+<p class="hint">O Pages serve arquivos estáticos. Mantém senhas, tokens e arquivos .env fora do repositório público.</p>
+</section>
+<section hidden>
+<p class="tag">PUBLICAÇÃO GUIADA</p>
+<h2>Publica pelo navegador</h2>
+<ol>
+<li>Cria um repositório <strong>Public</strong> no GitHub e inicializa com um README.</li>
+<li>Em <strong>Add file → Upload files</strong>, sobe os arquivos diretamente na raiz e confirma o commit na <code>main</code>.</li>
+<li>Em <strong>Settings → Pages</strong>, seleciona <strong>Deploy from a branch → main → /(root) → Save</strong>.</li>
+<li>Volta em <strong>Pages → Visit site</strong> quando o deploy concluir. Se der erro, abre a aba <strong>Actions</strong>.</li>
+</ol>
+<p class="hint">A publicação pode levar até 10 minutos. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site">Documentação oficial do GitHub Pages</a></p>
+</section>
+<section hidden>
+<p class="tag">DESAFIO DO LINK TROCADO</p>
+<h2>Tá online? Prova no celular.</h2>
+<div class="grid">
+<div class="panel"><h3>Quem publica</h3><p>Envia o link da demo. Exemplo: <code>usuario.github.io/sorteador-de-grupos/</code>.</p></div>
+<div class="panel"><h3>Quem testa</h3><p>Abre no celular ou em aba anônima. Usa o recurso principal sem instrução e devolve um elogio e uma sugestão.</p></div>
+</div>
+<p class="hint">No sorteador: põe cinco nomes fictícios em dois grupos. Confere se ficaram 3 e 2, testa pedir mais grupos do que nomes e copia o resultado.</p>
+</section>
+<section hidden>
+<p class="tag">QUANDO ENTRA BACKEND?</p>
+<h2>Pages + Supabase</h2>
+<div class="grid">
+<div class="panel"><h3>Sorteio local</h3><p>O navegador embaralha os nomes e monta os grupos. GitHub Pages basta para publicar a ferramenta.</p></div>
+<div class="panel"><h3>Resultado compartilhado</h3><p>Como extensão, o Supabase pode guardar o sorteio para outra pessoa abrir os mesmos grupos no celular. Na demonstração, use nomes fictícios.</p></div>
+</div>
+<p class="hint">No frontend, só a chave publicável com políticas de acesso por linha (RLS) bem definidas. Chaves secretas e <code>service_role</code> ficam no servidor. <a href="https://supabase.com/docs/guides/getting-started/api-keys">Chaves</a> · <a href="https://supabase.com/docs/guides/database/postgres/row-level-security">RLS</a></p>
+</section>
+<section hidden>
+<p class="tag">ENTREGA · QUARTA, 02/12</p>
+<h2>Dois links e uma demo</h2>
+<ul>
+<li>Compartilha o <strong>link do código</strong> e o <strong>link do site</strong>.</li>
+<li>Coloca a demo no post do LinkedIn com um print e explica a stack.</li>
+<li>Mostra a função principal e uma decisão técnica na apresentação.</li>
+</ul>
+<details><summary>Roteiro do facilitador · 2 horas</summary><p class="hint">15 min de demonstração, 25 min para enviar os arquivos, 20 min de deploy, 25 min de teste cruzado, 15 min para reunir as entregas e 20 min de folga para correções.</p></details>
+</section>
+</main>
+<nav aria-label="Navegação"><span id="position" aria-live="polite"></span><div><button id="back" aria-label="Slide anterior">←</button> <button id="next" aria-label="Próximo slide">→</button></div></nav>
+<script>
+const slides = [...document.querySelectorAll('main > section')];
+const back = document.querySelector('#back');
+const next = document.querySelector('#next');
+const position = document.querySelector('#position');
+let current = 0;
+function show(index) {
+  current = Math.min(slides.length - 1, Math.max(0, index));
+  slides.forEach((slide, i) => { slide.hidden = i !== current; });
+  back.disabled = current === 0;
+  next.disabled = current === slides.length - 1;
+  position.textContent = (current + 1) + ' / ' + slides.length + ' · Setas para navegar';
+}
+back.addEventListener('click', () => show(current - 1));
+next.addEventListener('click', () => show(current + 1));
+document.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    show(current + (event.key === 'ArrowRight' ? 1 : -1));
+  }
+});
+show(0);
+</script>
+</body>
+</html>
