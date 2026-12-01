@@ -11,7 +11,7 @@
 
 A **UNIDEV** é uma célula de aprendizagem cooperativa de programação do **Programa FOCCO**, na **UNEMAT Sinop**. Nos encontros, estudantes aprendem em conjunto, revisam o trabalho uns dos outros e aplicam o que aprenderam em exercícios, oficinas e mini projetos.
 
-👤 **Articulador da célula:** João Victor de Souza Costa
+👤 **Articulador da célula:** João Vitor de Souza Costa
 
 ## 🗓️ Cronograma
 
