@@ -1,4 +1,4 @@
-# UNIDEV — Trilha de Programação (Fundamentos)
+# Temporada 1 · Fundamentos de programação com C
 
 Objetivo da trilha:
 

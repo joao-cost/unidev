@@ -2,16 +2,16 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="artes/identidade-visual/svg/unidev-assinatura-fundo-escuro.svg">
-    <img src="artes/identidade-visual/svg/unidev-assinatura-fundo-claro.svg" alt="UNIDEV — Unindo Desenvolvedores" width="440">
+    <source media="(prefers-color-scheme: dark)" srcset="identidade-visual/svg/unidev-assinatura-fundo-escuro.svg">
+    <img src="identidade-visual/svg/unidev-assinatura-fundo-claro.svg" alt="UNIDEV — Unindo Desenvolvedores" width="440">
   </picture>
 </p>
 
 ---
 
-## Biblioteca de artes
+## Identidade visual
 
-Baixe a logo, o avatar e os arquivos editáveis na [biblioteca de artes da UNIDEV](artes/README.md).
+Baixe a logo, o avatar e os arquivos editáveis na [identidade visual da UNIDEV](identidade-visual/README.md).
 
 ## 📖 Sobre a Célula
 A **UNIDEV** é uma célula de estudos voltada ao aprendizado de **programação, lógica e fundamentos de desenvolvimento**, formando uma comunidade sólida de alunos que aprendem, praticam e evoluem juntos.
@@ -36,15 +36,15 @@ Se você quer aprender, trocar conhecimentos e crescer na área de desenvolvimen
 ---
 
 ### 🎓 Comece por aqui
-- **[Apresentação da Célula e Programa FOCCO](aulas/apresentacao/apresentacao_focco.md)**
+- **[Apresentação da Célula e Programa FOCCO](temporada-1/aulas/apresentacao/apresentacao_focco.md)**
 - **[Configuração do Ambiente (Dev-C++ Portable)](programas/config_ambiente.md)**
 
 ---
 
 ### Temporadas da UNIDEV
 
-- **[Temporada 1 · Fundamentos com C](TRILHA_C.md)** — trilha de programação e exercícios.
-- **[Temporada 2 · Retorno de 2026](temporadas/02-retorno-2026/README.md)** — quatro encontros de 26/11 a 02/12, com os slides reunidos numa pasta.
+- **[Temporada 1 · Fundamentos com C](temporada-1/README.md)** — trilha de programação e exercícios.
+- **[Temporada 2 · Retorno de 2026](temporada-2/README.md)** — cinco encontros do retorno, com os slides reunidos numa pasta.
 
 ---
 
