@@ -1,10 +1,17 @@
 # UNIDEV - Unindo Desenvolvedores 🚀
 
 <p align="center">
-  <img src="img/logo_unidev_sf.png" alt="UNIDEV Logo" width="200">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="artes/identidade-visual/svg/unidev-assinatura-fundo-escuro.svg">
+    <img src="artes/identidade-visual/svg/unidev-assinatura-fundo-claro.svg" alt="UNIDEV — Unindo Desenvolvedores" width="440">
+  </picture>
 </p>
 
 ---
+
+## Biblioteca de artes
+
+Baixe a logo, o avatar e os arquivos editáveis na [biblioteca de artes da UNIDEV](artes/README.md).
 
 ## 📖 Sobre a Célula
 A **UNIDEV** é uma célula de estudos voltada ao aprendizado de **programação, lógica e fundamentos de desenvolvimento**, formando uma comunidade sólida de alunos que aprendem, praticam e evoluem juntos.
