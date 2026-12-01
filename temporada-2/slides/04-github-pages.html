@@ -5,64 +5,98 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>UNIDEV | Oficina de GitHub Pages</title>
 <style>
-:root{color-scheme:dark;--b:#101b2b;--p:#1e2d42;--t:#f1f5f9;--m:#bfd1e1;--g:#d8fa72}
-*{box-sizing:border-box}body{margin:0;background:var(--b);color:var(--t);font:clamp(18px,1.75vw,27px)/1.38 system-ui,sans-serif}main,nav{width:min(91vw,1200px);margin:auto}main{display:grid;align-items:center;min-height:calc(100svh - 64px)}section{padding:26px 0}[hidden]{display:none!important}h1,h2,h3,p{margin:0 0 .55em}h1,h2{line-height:1.02;letter-spacing:-.045em}h1{font-size:clamp(44px,8vw,105px);max-width:13ch}h2{font-size:clamp(34px,5.2vw,68px)}h3{font-size:1.05em}strong,h3,a,.tag{color:var(--g)}.tag{font-size:.68em;font-weight:850;letter-spacing:.12em}.lead{color:var(--m);max-width:48ch}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.panel{padding:14px 18px;border-radius:12px;background:var(--p)}.panel :last-child{margin-bottom:0}ul,ol{padding-left:1.2em;margin:.45em 0}li+li{margin-top:.35em}code{font-size:.86em;overflow-wrap:anywhere}nav{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #586a80;padding:8px 0 12px;font-size:.74em}button{font:inherit;padding:6px 12px;background:var(--p);border:1px solid #8595a9;border-radius:8px;color:var(--t);cursor:pointer}button:disabled{opacity:.45}button:focus-visible,a:focus-visible{outline:3px solid var(--g);outline-offset:3px}.hint{font-size:.85em;color:var(--m)}@media(max-width:680px){.grid{grid-template-columns:1fr}main{min-height:0}}
+:root{color-scheme:dark;--bg:#0b0f19;--panel:#151e30;--edge:#384760;--ink:#f5f7fc;--muted:#bdc9db;--cyan:#6cddfa;--purple:#b8aeff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:clamp(17px,1.75vw,27px)/1.4 system-ui,sans-serif}main,nav{width:min(90vw,1320px);margin:auto}main{min-height:calc(100svh - 72px);display:grid;align-items:center}section{padding:32px 0}[hidden]{display:none!important}h1,h2,h3,p,figure{margin:0 0 .55em}h1,h2{line-height:1.05;letter-spacing:-.04em}h1{font-size:clamp(42px,7vw,98px);max-width:14ch}h2{font-size:clamp(32px,4.7vw,64px)}h3{font-size:1.02em;color:var(--purple)}strong,a{color:var(--cyan)}.tag{color:var(--purple);font-size:.72em;font-weight:800;letter-spacing:.09em}.lead{max-width:58ch}.hint,figcaption{color:var(--muted);font-size:.82em}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:.65em 0}.panel,.mock,.flow li{background:var(--panel);border:1px solid var(--edge);border-radius:12px;padding:.65em .8em}.panel :last-child,.mock :last-child{margin-bottom:0}.flow{display:flex;align-items:stretch;gap:1.5em;list-style:none;padding:0;margin:.65em 0}.flow li{position:relative;flex:1;margin:0}.flow li+li::before{content:"→";position:absolute;left:-1.25em;color:var(--cyan)}.flow small{display:block;color:var(--muted);font-size:.73em}.mock{font-size:.88em}.mock header{border-bottom:1px solid var(--edge);padding-bottom:.45em;margin-bottom:.55em;color:var(--purple);font-weight:700}.mock dl{display:grid;grid-template-columns:auto 1fr;gap:.35em .8em;margin:0 0 .6em}.mock dd{margin:0;color:var(--cyan)}.mock span.pill{display:inline-block;background:#2b4965;border-radius:6px;padding:.15em .5em}.mock pre{white-space:pre-wrap;margin:0}ol,ul{margin:.45em 0;padding-left:1.25em}li+li{margin-top:.35em}code{font-size:.88em;overflow-wrap:anywhere}nav{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--edge);padding:8px 0 12px;font-size:.78em;gap:8px}nav div{white-space:nowrap}button{font:inherit;padding:6px 12px;background:var(--panel);border:1px solid var(--edge);border-radius:8px;color:var(--ink);cursor:pointer}button:disabled{opacity:.42}summary{cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}@media(max-width:720px){.grid{grid-template-columns:1fr}.flow{display:grid;gap:1.1em}.flow li+li::before{content:"↓";left:.8em;top:-1.25em}section{padding:22px 0}}
 </style>
 </head>
 <body>
 <main>
 <section>
-<p class="tag">UNIDEV / FOCCO · TERÇA, 01/12/2026</p>
-<h1>Do <strong>index.html</strong> ao link público</h1>
-<p class="lead">Publicar no GitHub Pages, testar o projeto de um colega e levar o link da demo pra quarta.</p>
+<p class="tag">UNIDEV · FOCCO · UNEMAT SINOP · 01/12/2026</p>
+<h1>Seu projeto no <strong>GitHub Pages</strong></h1>
+<p class="lead">Hoje vamos pegar um mini projeto que já funciona no computador, publicar e testar o link com um colega.</p>
+<p>João Victor de Souza Costa · Articulador da UNIDEV</p>
 </section>
 <section hidden>
-<p class="tag">ANTES DO DEPLOY</p>
-<h2>O que vai no repositório?</h2>
-<div class="grid">
-<div class="panel"><h3>Um repo público por projeto</h3><p>Se for em grupo, uma pessoa publica e todo mundo usa o mesmo link. O projeto de demonstração é o sorteador de grupos.</p></div>
-<div class="panel"><h3>Arquivos na raiz da main</h3><p><code>index.html</code>, <code>style.css</code>, <code>script.js</code> e imagens, se houver. Usa caminhos relativos como <code>./style.css</code>.</p></div>
-</div>
-<p class="hint">O Pages serve arquivos estáticos. Mantém senhas, tokens e arquivos .env fora do repositório público.</p>
-</section>
-<section hidden>
-<p class="tag">PUBLICAÇÃO GUIADA</p>
-<h2>Publica pelo navegador</h2>
-<ol>
-<li>Cria um repositório <strong>Public</strong> no GitHub e inicializa com um README.</li>
-<li>Em <strong>Add file → Upload files</strong>, sobe os arquivos diretamente na raiz e confirma o commit na <code>main</code>.</li>
-<li>Em <strong>Settings → Pages</strong>, seleciona <strong>Deploy from a branch → main → /(root) → Save</strong>.</li>
-<li>Volta em <strong>Pages → Visit site</strong> quando o deploy concluir. Se der erro, abre a aba <strong>Actions</strong>.</li>
+<h2>Como os arquivos viram um site</h2>
+<figure>
+<ol class="flow">
+<li><strong>1. Computador</strong><small>Abra e teste o index.html.</small></li>
+<li><strong>2. Repositório</strong><small>Envie os arquivos para a main.</small></li>
+<li><strong>3. GitHub Pages</strong><small>Ative a publicação.</small></li>
+<li><strong>4. Navegador</strong><small>Abra o link e teste a função principal.</small></li>
 </ol>
-<p class="hint">A publicação pode levar até 10 minutos. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site">Documentação oficial do GitHub Pages</a></p>
+<figcaption>Vamos percorrer o fluxo com um sorteador de grupos. Depois, repita com seu próprio mini projeto.</figcaption>
+</figure>
+<p>Separe a pasta do projeto e entre na sua conta do GitHub. Se o trabalho for em grupo, combinem quem vai publicar.</p>
 </section>
 <section hidden>
-<p class="tag">DESAFIO DO LINK TROCADO</p>
-<h2>Tá online? Prova no celular.</h2>
+<h2>Prepare a pasta do projeto</h2>
 <div class="grid">
-<div class="panel"><h3>Quem publica</h3><p>Envia o link da demo. Exemplo: <code>usuario.github.io/sorteador-de-grupos/</code>.</p></div>
-<div class="panel"><h3>Quem testa</h3><p>Abre no celular ou em aba anônima. Usa o recurso principal sem instrução e devolve um elogio e uma sugestão.</p></div>
+<ol><li>Abra o <code>index.html</code> localmente no navegador e use a função principal.</li><li>Se houver CSS, JS ou imagens, envie junto e preserve as pastas. Use caminhos como <code>./style.css</code>.</li><li>Extraia o ZIP antes do upload. Senhas, tokens e arquivos <code>.env</code> devem ficar fora do repositório público.</li></ol>
+<figure class="mock"><header>Raiz do repositório</header><pre>sorteador-de-grupos/
+├── index.html
+├── style.css
+├── script.js
+└── README.md</pre><figcaption>Exemplo com arquivos separados. Se o projeto tiver tudo no HTML, envie o index.html.</figcaption></figure>
 </div>
-<p class="hint">No sorteador: põe cinco nomes fictícios em dois grupos. Confere se ficaram 3 e 2, testa pedir mais grupos do que nomes e copia o resultado.</p>
 </section>
 <section hidden>
-<p class="tag">QUANDO ENTRA BACKEND?</p>
-<h2>Pages + Supabase</h2>
+<h2>Crie o repositório e envie os arquivos</h2>
 <div class="grid">
-<div class="panel"><h3>Sorteio local</h3><p>O navegador embaralha os nomes e monta os grupos. GitHub Pages basta para publicar a ferramenta.</p></div>
-<div class="panel"><h3>Resultado compartilhado</h3><p>Como extensão, o Supabase pode guardar o sorteio para outra pessoa abrir os mesmos grupos no celular. Na demonstração, use nomes fictícios.</p></div>
+<ol><li>No GitHub, clique em <strong>+ → New repository</strong>.</li><li>Dê um nome ao projeto, marque <strong>Public</strong>, adicione um README e crie o repositório.</li><li>Na aba <strong>Code</strong>, escolha <strong>Add file → Upload files</strong>. Arraste os arquivos e clique em <strong>Commit changes</strong>.</li></ol>
+<figure class="mock"><header>GitHub · Code · main</header><p><span class="pill">Add file ▾</span> → <span class="pill">Upload files</span></p><p>⬆ Arraste os arquivos do projeto aqui</p><p><span class="pill">Commit changes</span></p><figcaption>Esquema da tela. Depois do envio, confirme que o index.html aparece na lista de arquivos da main.</figcaption></figure>
 </div>
-<p class="hint">No frontend, só a chave publicável com políticas de acesso por linha (RLS) bem definidas. Chaves secretas e <code>service_role</code> ficam no servidor. <a href="https://supabase.com/docs/guides/getting-started/api-keys">Chaves</a> · <a href="https://supabase.com/docs/guides/database/postgres/row-level-security">RLS</a></p>
 </section>
 <section hidden>
-<p class="tag">ENTREGA · QUARTA, 02/12</p>
-<h2>Dois links e uma demo</h2>
+<h2>Ative a publicação no Pages</h2>
+<div class="grid">
+<ol><li>Dentro do repositório, abra <strong>Settings → Pages</strong>.</li><li>Em <strong>Build and deployment</strong>, escolha as opções do esquema ao lado e clique em <strong>Save</strong>.</li><li>Acompanhe o deploy na aba <strong>Actions</strong>. Quando concluir, volte a <strong>Pages → Visit site</strong>.</li></ol>
+<figure class="mock"><header>GitHub · Settings → Pages</header><dl><dt>Source</dt><dd>Deploy from a branch</dd><dt>Branch</dt><dd>main</dd><dt>Pasta</dt><dd>/(root)</dd></dl><span class="pill">Save</span><figcaption>Esquema da tela de configuração.</figcaption></figure>
+</div>
+<p class="hint"><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site">Guia oficial de publicação</a></p>
+</section>
+<section hidden>
+<h2>Entenda os dois endereços</h2>
+<div class="grid">
+<article class="panel"><h3>Repositório · para ver os arquivos</h3><p><code>github.com/seu-usuario/sorteador-de-grupos</code></p><p>Quem abre vê o código, os arquivos e o README. Use esse endereço para mostrar como o projeto foi feito.</p></article>
+<article class="panel"><h3>Site · para usar o projeto</h3><p><code>seu-usuario.github.io/sorteador-de-grupos/</code></p><p>Quem abre vê a ferramenta funcionando. Copie o endereço real pelo botão <strong>Visit site</strong>.</p></article>
+</div>
+<p class="hint">Os endereços acima são exemplos. O GitHub mostra o link do seu projeto depois da publicação.</p>
+</section>
+<section hidden>
+<h2>Teste com um colega</h2>
+<div class="grid">
+<article class="panel"><h3>Quem publicou</h3><p>Manda o <strong>link do site</strong> para um colega junto de uma tarefa curta. Exemplo: «Separe cinco nomes fictícios em dois grupos».</p></article>
+<article class="panel"><h3>Quem recebeu</h3><p>Abre o site no celular ou numa janela anônima. No sorteador, confere se saíram grupos de três e dois e se o botão de copiar funciona.</p></article>
+</div>
+<p>Conta o que funcionou e onde ficou difícil. Se algo quebrar, anota o que fez para quem publicou conseguir repetir o teste.</p>
+</section>
+<section hidden>
+<h2>Se o site não abrir direito</h2>
 <ul>
-<li>Compartilha o <strong>link do código</strong> e o <strong>link do site</strong>.</li>
-<li>Coloca a demo no post do LinkedIn com um print e explica a stack.</li>
-<li>Mostra a função principal e uma decisão técnica na apresentação.</li>
+<li><strong>Deu 404?</strong> Confira o endereço em <strong>Settings → Pages</strong>, a execução em <strong>Actions</strong> e se <code>index.html</code> está na raiz configurada.</li>
+<li><strong>Abriu sem estilo ou sem imagens?</strong> Confira o nome dos arquivos, incluindo maiúsculas e minúsculas, e use caminhos relativos como <code>./style.css</code>.</li>
+<li><strong>O botão não funciona?</strong> Confira se o arquivo JS foi publicado. Abra <strong>F12 → Console</strong> e leia a primeira mensagem de erro.</li>
 </ul>
-<details><summary>Roteiro do facilitador · 2 horas</summary><p class="hint">15 min de demonstração, 25 min para enviar os arquivos, 20 min de deploy, 25 min de teste cruzado, 15 min para reunir as entregas e 20 min de folga para correções.</p></details>
+<p class="hint">Depois de corrigir, faça um novo commit na main e aguarde a publicação antes de testar de novo.</p>
+</section>
+<section hidden>
+<p class="tag">ENCERRAMENTO · QUARTA, 02/12 · 17H ÀS 19H</p>
+<h2>O que mostrar na quarta</h2>
+<div class="grid">
+<ol><li><strong>Post no LinkedIn:</strong> publique um print, explique o que o projeto faz, cite as tecnologias usadas e inclua o link do site para quem quiser testar.</li><li><strong>Na apresentação:</strong> abra o site, use a função principal e explique uma decisão que você tomou. Tenha o link do repositório à mão para mostrar o código.</li></ol>
+<article class="panel"><h3>Exemplo de post · Sorteador de Grupos</h3><p>«Fiz uma página que divide uma lista de nomes em grupos equilibrados. Usei HTML, CSS e JavaScript. Os grupos ficam com tamanhos diferentes por no máximo uma pessoa. Publiquei no GitHub Pages e testei com cinco nomes.»</p><p class="hint">Ao postar, adicione o print e o endereço do seu site.</p></article>
+</div>
+</section>
+<section hidden>
+<h2>Quando eu precisaria de um backend?</h2>
+<div class="grid">
+<article class="panel"><h3>Para sortear na hora</h3><p>O JavaScript embaralha e divide os nomes no navegador. O GitHub Pages hospeda a página e os arquivos do projeto.</p></article>
+<article class="panel"><h3>Para guardar e compartilhar o mesmo sorteio</h3><p>Um serviço como o Supabase pode gravar o resultado em um banco. Outro aparelho abre o mesmo sorteio usando um identificador.</p></article>
+</div>
+<p class="hint">O backend é uma extensão opcional do sorteador. Para a oficina, vamos publicar a versão que funciona no navegador.</p>
+<details><summary>Roteiro do articulador · 2 horas</summary><p>15 min de demonstração, 25 min para preparar e enviar os arquivos, 20 min de publicação, 25 min de teste em dupla, 20 min para ajustes e 15 min para organizar a apresentação de quarta.</p></details>
 </section>
 </main>
 <nav aria-label="Navegação"><span id="position" aria-live="polite"></span><div><button id="back" aria-label="Slide anterior">←</button> <button id="next" aria-label="Próximo slide">→</button></div></nav>
