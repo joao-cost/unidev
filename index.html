@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça a UNIDEV, célula de aprendizagem cooperativa de programação do FOCCO na UNEMAT Sinop, e acompanhe os encontros.">
+  <meta name="theme-color" content="#0b0f19">
+  <title>UNIDEV · Unindo Desenvolvedores</title>
+  <link rel="icon" href="./identidade-visual/svg/unidev-simbolo-fundo-escuro.svg" type="image/svg+xml">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0f19;
+      --surface: #141b2b;
+      --line: #303b55;
+      --text: #f7f8fc;
+      --muted: #bac5d9;
+      --cyan: #71ddf7;
+      --purple: #b9adff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.55 system-ui, sans-serif; }
+    a { color: var(--cyan); text-underline-offset: .24em; }
+    a:focus-visible { outline: 3px solid var(--purple); outline-offset: 5px; }
+    img { display: block; max-width: 100%; height: auto; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .site-header, footer { border-block-end: 1px solid var(--line); }
+    .header-inner, .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 18px; padding-block: 16px; }
+    .brand { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; color: var(--text); font-weight: 800; letter-spacing: .09em; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    nav a { font-size: .9rem; color: var(--muted); }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { line-height: 1.02; letter-spacing: -.055em; text-wrap: balance; }
+    h1 { font-size: clamp(2.8rem, 7.4vw, 6.5rem); }
+    h1 span { color: var(--cyan); }
+    h2 { font-size: clamp(2rem, 4.6vw, 3.6rem); }
+    h3 { line-height: 1.2; font-size: 1.25rem; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: center; gap: 32px; padding: clamp(44px, 7vw, 94px) 0 clamp(32px, 5vw, 58px); }
+    .hero .lead { margin-block: 18px 12px; max-width: 57ch; font-size: clamp(1rem, 2vw, 1.23rem); color: var(--muted); }
+    .meta { color: var(--muted); }
+    .tag { font-size: .76rem; text-transform: uppercase; letter-spacing: .14em; font-weight: 800; color: var(--purple); margin-block-end: 12px; }
+    .mark { margin: 0; justify-self: center; padding: clamp(8px, 3vw, 30px); }
+    .mark img { width: min(29vw, 300px); }
+    .event { display: grid; grid-template-columns: 1fr minmax(220px, 360px); align-items: center; gap: 25px 40px; padding: clamp(22px, 4vw, 46px); background: var(--surface); border: 1px solid var(--line); border-inline-start: 5px solid #1ab6e8; border-radius: 16px; }
+    .event p:not(.tag) { margin-top: 14px; color: var(--muted); }
+    .event dl { margin: 0 0 18px; }
+    .event dl div { padding: 7px 0; border-bottom: 1px solid var(--line); }
+    dt { font-size: .8rem; color: var(--purple); font-weight: 750; }
+    dd { margin: 0; }
+    .button { display: inline-block; border-radius: 8px; padding: 10px 14px; color: var(--bg); background: var(--cyan); font-weight: 800; text-decoration: none; }
+    .button:hover { background: #b8effc; }
+    .materials { padding: clamp(38px, 7vw, 76px) 0; }
+    .cards { margin-top: 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .cards article { padding: 19px; border: 1px solid var(--line); border-radius: 12px; }
+    .cards p { color: var(--muted); margin: 7px 0 12px; }
+    .links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+    footer { border-block: 1px solid var(--line) 0; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 760px) {
+      .hero, .event, .cards { grid-template-columns: 1fr; }
+      .hero { gap: 14px; }
+      .mark { grid-row: 1; justify-self: start; padding: 0; }
+      .mark img { width: 86px; }
+      .footer-inner { flex-wrap: wrap; }
+    }
+    @media (max-width: 480px) {
+      .header-inner { align-items: flex-start; flex-direction: column; gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><img src="./identidade-visual/svg/unidev-simbolo-fundo-escuro.svg" width="34" height="34" alt="">UNIDEV</a>
+      <nav aria-label="Navegação principal">
+        <a href="#encontro">Confraternização</a>
+        <a href="#materiais">Materiais</a>
+        <a href="https://github.com/joao-cost/unidev">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="titulo">
+      <div>
+        <p class="tag">Programa FOCCO · UNEMAT Sinop</p>
+        <h1 id="titulo">Unindo <span>Desenvolvedores</span></h1>
+        <p class="lead">A UNIDEV é uma célula de aprendizagem cooperativa de programação. A gente aprende em conjunto, revisa o trabalho dos colegas e coloca a mão na massa em oficinas e mini projetos.</p>
+        <p class="meta"><strong>Articulador da célula</strong> · João Vitor de Souza Costa</p>
+      </div>
+      <figure class="mark"><img src="./identidade-visual/svg/unidev-simbolo-fundo-escuro.svg" width="210" height="210" alt="Símbolo da UNIDEV em ciano e roxo"></figure>
+    </section>
+
+    <section id="encontro" class="event" aria-labelledby="titulo-encontro">
+      <div>
+        <p class="tag">Último encontro de 2026</p>
+        <h2 id="titulo-encontro">Apresentações e confraternização</h2>
+        <p>Vem ver o que a turma criou, apresentar seu mini projeto e fechar a temporada com a gente.</p>
+      </div>
+      <div>
+        <dl>
+          <div><dt>Data e horário</dt><dd><time datetime="2026-12-02">Quarta-feira, 2 de dezembro de 2026</time> · 17h às 19h</dd></div>
+          <div><dt>Local</dt><dd>Divulgado no grupo do WhatsApp</dd></div>
+        </dl>
+        <a class="button" href="https://chat.whatsapp.com/LVwI3HiMFCT2e9khOhGhqY">Entrar no grupo do WhatsApp</a>
+      </div>
+    </section>
+
+    <section id="materiais" class="materials" aria-labelledby="titulo-materiais">
+      <h2 id="titulo-materiais">Materiais dos encontros</h2>
+      <div class="cards">
+        <article>
+          <p class="tag">Temporada 1 · Fev a abr de 2026</p>
+          <h3>Fundamentos de programação com C</h3>
+          <p>Aulas e exercícios de lógica, estruturas de controle e funções.</p>
+          <a href="https://github.com/joao-cost/unidev/tree/main/temporada-1">Ver a trilha de C</a>
+        </article>
+        <article>
+          <p class="tag">Temporada 2 · Nov a dez de 2026</p>
+          <h3>Do pitch ao mini projeto publicado</h3>
+          <p>Treino de pitch, oficinas de currículo e LinkedIn, publicação e apresentação dos projetos.</p>
+          <div class="links">
+            <a href="https://github.com/joao-cost/unidev/tree/main/temporada-2">Ver os cinco encontros</a>
+            <a href="./temporada-2/slides/04-github-pages.html">Abrir a oficina de GitHub Pages</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>UNIDEV · FOCCO · UNEMAT Sinop</span>
+      <a href="https://github.com/joao-cost/unidev/tree/main/identidade-visual">Baixar a identidade visual</a>
+    </div>
+  </footer>
+</body>
+</html>
