@@ -54,7 +54,7 @@
     .cards article { padding: 19px; border: 1px solid var(--line); border-radius: 12px; }
     .cards p { color: var(--muted); margin: 7px 0 12px; }
     .links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
-    footer { border-block: 1px solid var(--line) 0; color: var(--muted); font-size: .9rem; }
+    footer { border-block-start: 1px solid var(--line); border-block-end: 0; color: var(--muted); font-size: .9rem; }
     @media (max-width: 760px) {
       .hero, .event, .cards { grid-template-columns: 1fr; }
       .hero { gap: 14px; }
@@ -64,6 +64,7 @@
     }
     @media (max-width: 480px) {
       .header-inner { align-items: flex-start; flex-direction: column; gap: 8px; }
+      h1 { font-size: clamp(2rem, 9vw, 2.8rem); }
     }
   </style>
 </head>
