@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Divida uma lista de participantes em grupos equilibrados com o sorteador da UNIDEV.">
+  <meta name="theme-color" content="#0b0f19">
+  <title>Sorteador de Grupos · UNIDEV</title>
+  <link rel="icon" href="./unidev.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="https://joao-cost.github.io/unidev/">
+        <img src="./unidev.svg" alt="" width="40" height="40">
+        UNIDEV
+      </a>
+      <a class="source-link" href="https://github.com/joao-cost/unidev/tree/main/projetos/sorteador-de-grupos">Ver código <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <header class="intro">
+      <p class="context">Oficina UNIDEV · Programa FOCCO · UNEMAT Sinop</p>
+      <h1>Sorteador de <span>Grupos</span></h1>
+      <p>Monte equipes equilibradas para uma aula, oficina ou trabalho em grupo.</p>
+    </header>
+
+    <div class="workspace">
+      <form id="sort-form" class="panel form-panel" aria-labelledby="form-title" novalidate>
+        <div class="panel-heading">
+          <h2 id="form-title">Participantes</h2>
+          <button id="example" class="button secondary" type="button">Usar exemplo</button>
+        </div>
+        <label for="names">Lista de nomes</label>
+        <textarea id="names" rows="7" placeholder="Ana&#10;Bruno&#10;Camila" aria-describedby="names-help" required></textarea>
+        <p id="names-help" class="hint">Digite um nome por linha.</p>
+        <div class="quantity">
+          <label for="group-count">Quantidade de grupos</label>
+          <input id="group-count" type="number" inputmode="numeric" min="1" step="1" value="2" required>
+        </div>
+        <p id="error" class="error" role="alert" hidden></p>
+        <button class="button primary" type="submit"><span aria-hidden="true">⤨</span> Sortear grupos</button>
+      </form>
+
+      <section class="panel results-panel" aria-labelledby="results-title">
+        <div class="panel-heading">
+          <div>
+            <h2 id="results-title">Resultado</h2>
+            <p id="summary" class="hint" role="status"></p>
+          </div>
+          <button id="copy" class="button secondary" type="button" hidden>Copiar grupos</button>
+        </div>
+        <div id="empty" class="empty">
+          <div class="team-symbol" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p>Os grupos vão aparecer aqui.</p>
+        </div>
+        <div id="groups" class="group-grid"></div>
+        <p id="copy-status" class="hint" role="status"></p>
+        <noscript><p>Ative o JavaScript no navegador para sortear os grupos.</p></noscript>
+      </section>
+    </div>
+  </main>
+
+  <footer class="container footer">
+    <span>Mini projeto da UNIDEV</span>
+    <a href="https://joao-cost.github.io/unidev/temporada-2/slides/04-github-pages.html">Oficina de GitHub Pages <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
