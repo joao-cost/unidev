@@ -5,22 +5,130 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UNIDEV | Encerramento da Temporada 2</title>
 <style>
-:root{color-scheme:dark;--bg:#0b0f19;--panel:#171e30;--text:#f4f6ff;--muted:#c2cada;--cyan:#1ab6e8;--purple:#6c5ce7}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:clamp(18px,2.2vw,31px)/1.4 system-ui,sans-serif}main,nav{width:min(90vw,1130px);margin:auto}main{min-height:calc(100svh - 72px);display:grid;align-items:center}section{padding:2rem 0}section[hidden]{display:none}h1,h2{line-height:1.04;letter-spacing:-.045em;margin:0 0 .3em}h1{font-size:clamp(44px,7vw,100px);max-width:15ch}h2{font-size:clamp(36px,5.5vw,73px)}p,li{margin:0 0 .6em}.tag{color:var(--cyan);font-size:.66em;letter-spacing:.12em;font-weight:800}.note{background:var(--panel);border-left:4px solid var(--purple);padding:14px 18px;color:var(--muted)}nav{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--purple);padding:.4em 0;font-size:.77em}button{font:inherit;color:var(--text);background:var(--panel);border:1px solid #8c82ed;border-radius:7px;padding:5px 11px;cursor:pointer}button:disabled{opacity:.45}button:focus-visible{outline:3px solid var(--cyan)}
-
-.slide-download{display:inline-block;background:var(--panel);border:1px solid var(--edge,#73839a);border-radius:8px;padding:6px 10px;color:var(--accent,var(--cyan));font:inherit;text-decoration:none;white-space:nowrap}
-.slide-download:hover{text-decoration:underline}
-.slide-download:focus-visible{outline:3px solid var(--accent,var(--cyan));outline-offset:2px}
-nav{flex-wrap:wrap;gap:8px}
-nav .controls{flex-wrap:wrap}
-</style></head>
+:root {
+  color-scheme: dark;
+  --bg: #0b0f19;
+  --panel: #151e30;
+  --line: #3d4a66;
+  --text: #f4f6ff;
+  --muted: #c2cada;
+  --cyan: #71ddf7;
+  --purple: #b9adff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at 88% 0%, #201a38, var(--bg) 52%);
+  color: var(--text);
+  font: clamp(17px, 1.8vw, 27px)/1.45 system-ui, sans-serif;
+}
+main, nav { width: min(91vw, 1200px); margin-inline: auto; }
+main { min-height: calc(100svh - 72px); display: grid; align-items: center; }
+section { padding-block: clamp(18px, 4vh, 42px); }
+[hidden] { display: none !important; }
+h1, h2, h3, p { margin: 0; }
+h1, h2 { line-height: 1.04; letter-spacing: -.045em; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 6.8vw, 5.5rem); }
+h2 { font-size: clamp(2rem, 5.4vw, 4.1rem); }
+h3 { font-size: 1em; line-height: 1.2; }
+p + p { margin-top: .7em; }
+strong, a { color: var(--cyan); }
+.tag { color: var(--purple); letter-spacing: .1em; font-size: .65em; font-weight: 800; margin-bottom: 14px; }
+.lead { max-width: 64ch; margin-top: 16px; color: var(--muted); }
+.cover { display: grid; grid-template-columns: minmax(0, 1fr) minmax(120px, .45fr); gap: 20px; align-items: center; }
+.logo { display: block; width: min(24vw, 260px); height: auto; justify-self: center; }
+.box, .pillars > div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: .65em .85em; }
+.box { margin-top: 18px; border-inline-start: 4px solid var(--cyan); }
+.agenda { margin: .7em 0 0; padding-left: 1.35em; }
+.agenda li + li { margin-top: .55em; }
+.pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 18px 0 10px; }
+.pillars dt { font-weight: 750; color: var(--cyan); }
+.pillars dd { margin: .25em 0 0; color: var(--muted); font-size: .85em; }
+.source { font-size: .64em; margin-top: 12px; }
+.slogan { margin-top: 1.1em; color: var(--cyan); font-weight: 750; }
+nav, .nav-label, .controls { display: flex; align-items: center; gap: 8px; }
+nav { flex-wrap: wrap; justify-content: space-between; border-top: 1px solid var(--line); padding: 10px 0; font-size: .77em; }
+.nav-label img { width: 32px; height: 32px; }
+button, .slide-download { font: inherit; padding: 5px 10px; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 7px; }
+button { cursor: pointer; }
+button:disabled { opacity: .45; cursor: default; }
+.slide-download { text-decoration: none; color: var(--cyan); }
+.slide-download:hover { text-decoration: underline; }
+:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
+@media (max-width: 760px) {
+  .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .cover, .pillars { grid-template-columns: 1fr; }
+  .logo { grid-row: 1; justify-self: start; width: 90px; }
+}
+</style>
+</head>
 <body>
 <main>
-<section><p class="tag">UNIDEV · TEMPORADA 2 · 02/12/2026</p><h1>Apresentações e encerramento</h1><p>Mini projetos, primeiro post técnico e confraternização da célula.</p></section>
-<section hidden><p class="tag">APRESENTAÇÃO</p><h2>Mostre o projeto funcionando</h2><ol><li>Diga o que a ferramenta faz.</li><li>Abra a demo e mostre a função principal.</li><li>Conte qual stack usou e destaque uma decisão de implementação.</li><li>Compartilhe o post do LinkedIn e os links do código e da demo.</li></ol><p class="note">Sugestão: até 2 minutos por pessoa ou equipe. Se a internet falhar, mostre um print ou vídeo curto.</p></section>
-<section hidden><p class="tag">ENCERRAMENTO</p><h2>O que a gente leva daqui?</h2><p>Depois das apresentações, cada pessoa pode compartilhar uma coisa que aprendeu ou uma ideia para os próximos encontros.</p><p>Em seguida, confraternização da UNIDEV.</p></section>
+  <section class="cover">
+    <div>
+      <p class="tag">UNIDEV · FOCCO · UNEMAT SINOP · 02/12/2026</p>
+      <h1>Apresentações e encerramento</h1>
+      <p class="lead">Último encontro da Temporada 2 · Mini projetos, LinkedIn e confraternização.</p>
+    </div>
+    <img class="logo" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22210%22%20height%3D%22210%22%20viewBox%3D%220%200%20210%20210%22%20role%3D%22img%22%20aria-labelledby%3D%22titulo%22%3E%3Ctitle%20id%3D%22titulo%22%3EUNIDEV%20%E2%80%94%20simbolo%20fundo-escuro%3C%2Ftitle%3E%3Cg%20id%3D%22simbolo%22%3E%3Cg%20transform%3D%22translate(-3%2041)%22%3E%3Cdefs%3E%3CclipPath%20id%3D%22acento-1%22%3E%3Crect%20x%3D%22143%22%20y%3D%220%22%20width%3D%2265%22%20height%3D%22150%22%2F%3E%3C%2FclipPath%3E%3C%2Fdefs%3E%3Cpath%20fill%3D%22%231AB6E8%22%20fill-rule%3D%22evenodd%22%20d%3D%22M15%2070%2059%2026%2077%2044%2077%2034H139V44L157%2026%20201%2070%20157%20114%20139%2096V107H77V96L59%20114Z%20M45%2070%2068%2048V92Z%20M171%2070%20148%2048V92Z%20M80%2047H94V72C94%2082%2099%2088%20108%2088C117%2088%20122%2082%20122%2072V47H136V72C136%2090%20125%20102%20108%20102C91%20102%2080%2090%2080%2072Z%22%2F%3E%3Cg%20clip-path%3D%22url(%23acento-1)%22%3E%3Cpath%20fill%3D%22%236C5CE7%22%20fill-rule%3D%22evenodd%22%20d%3D%22M15%2070%2059%2026%2077%2044%2077%2034H139V44L157%2026%20201%2070%20157%20114%20139%2096V107H77V96L59%20114Z%20M45%2070%2068%2048V92Z%20M171%2070%20148%2048V92Z%20M80%2047H94V72C94%2082%2099%2088%20108%2088C117%2088%20122%2082%20122%2072V47H136V72C136%2090%20125%20102%20108%20102C91%20102%2080%2090%2080%2072Z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E" width="210" height="210" alt="Símbolo da UNIDEV">
+  </section>
+
+  <section hidden>
+    <p class="tag">OBJETIVO DA ATIVIDADE</p>
+    <h2>Mostrar o que a gente sabe fazer</h2>
+    <p class="lead">Criar uma ferramenta simples, publicar o projeto e explicar as escolhas de um jeito que qualquer pessoa consiga entender.</p>
+    <div class="box">
+      <p>O <strong>LinkedIn</strong> foi o espaço pra atualizar o perfil e compartilhar o trabalho em um primeiro post técnico.</p>
+      <p>Na apresentação, a turma conhece projetos diferentes e aprende com as soluções dos colegas.</p>
+    </div>
+  </section>
+
+  <section hidden>
+    <p class="tag">APRESENTAÇÕES</p>
+    <h2>O que mostrar em 5 minutos</h2>
+    <ol class="agenda">
+      <li><strong>Apresente a ferramenta.</strong> Diga o que ela faz e qual problema resolve.</li>
+      <li><strong>Abra a demo.</strong> Mostre a função principal funcionando.</li>
+      <li><strong>Conte como você fez.</strong> Diga quais tecnologias usou e explique uma decisão que tomou.</li>
+      <li><strong>Mostre seu LinkedIn.</strong> Abra o perfil atualizado e o primeiro post. Conte como você apresentou o projeto ali.</li>
+    </ol>
+    <p class="box">Cerca de <strong>5 minutos por pessoa</strong>.</p>
+  </section>
+
+  <section hidden>
+    <p class="tag">APRENDIZAGEM COOPERATIVA</p>
+    <h2>Os cinco pilares do FOCCO na prática</h2>
+    <dl class="pillars">
+      <div><dt>Interdependência positiva</dt><dd>Cada projeto traz uma solução diferente e vira referência pra quem está aprendendo junto.</dd></div>
+      <div><dt>Responsabilidade individual</dt><dd>Cada pessoa prepara sua entrega e explica as próprias escolhas.</dd></div>
+      <div><dt>Interação promotora</dt><dd>A turma testou projetos em dupla, tirou dúvidas e compartilhou dicas.</dd></div>
+      <div><dt>Habilidades sociais</dt><dd>A gente pratica comunicação clara, escuta e feedback respeitoso.</dd></div>
+      <div><dt>Processamento de grupo</dt><dd>Depois das apresentações, a turma conversa sobre o que funcionou e o que pode melhorar no próximo encontro.</dd></div>
+    </dl>
+    <p class="source"><a href="https://portal.unemat.br/media/files/Editora/E-book%20-%20Focco.pdf#page=35">Referência · FOCCO na Aprendizagem Cooperativa (UNEMAT)</a></p>
+  </section>
+
+  <section class="cover" hidden>
+    <div>
+      <p class="tag">ENCERRAMENTO DA TEMPORADA 2</p>
+      <h2>Valeu por fazer parte!</h2>
+      <p class="lead">Obrigado a quem apresentou, a quem acompanhou os encontros e a quem ajudou os colegas ao longo da temporada. Se você não conseguiu estar aqui hoje ou terminar a atividade, fica o nosso agradecimento também.</p>
+      <p>Voltamos com os encontros em <strong>2027</strong>. Se ficou alguma dúvida, manda no grupo ou me chama no privado. A gente vai conversando.</p>
+      <p class="slogan">UNIDEV · Unindo desenvolvedores para um futuro mais forte.</p>
+    </div>
+    <img class="logo" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22210%22%20height%3D%22210%22%20viewBox%3D%220%200%20210%20210%22%20role%3D%22img%22%20aria-labelledby%3D%22titulo%22%3E%3Ctitle%20id%3D%22titulo%22%3EUNIDEV%20%E2%80%94%20simbolo%20fundo-escuro%3C%2Ftitle%3E%3Cg%20id%3D%22simbolo%22%3E%3Cg%20transform%3D%22translate(-3%2041)%22%3E%3Cdefs%3E%3CclipPath%20id%3D%22acento-1%22%3E%3Crect%20x%3D%22143%22%20y%3D%220%22%20width%3D%2265%22%20height%3D%22150%22%2F%3E%3C%2FclipPath%3E%3C%2Fdefs%3E%3Cpath%20fill%3D%22%231AB6E8%22%20fill-rule%3D%22evenodd%22%20d%3D%22M15%2070%2059%2026%2077%2044%2077%2034H139V44L157%2026%20201%2070%20157%20114%20139%2096V107H77V96L59%20114Z%20M45%2070%2068%2048V92Z%20M171%2070%20148%2048V92Z%20M80%2047H94V72C94%2082%2099%2088%20108%2088C117%2088%20122%2082%20122%2072V47H136V72C136%2090%20125%20102%20108%20102C91%20102%2080%2090%2080%2072Z%22%2F%3E%3Cg%20clip-path%3D%22url(%23acento-1)%22%3E%3Cpath%20fill%3D%22%236C5CE7%22%20fill-rule%3D%22evenodd%22%20d%3D%22M15%2070%2059%2026%2077%2044%2077%2034H139V44L157%2026%20201%2070%20157%20114%20139%2096V107H77V96L59%20114Z%20M45%2070%2068%2048V92Z%20M171%2070%20148%2048V92Z%20M80%2047H94V72C94%2082%2099%2088%20108%2088C117%2088%20122%2082%20122%2072V47H136V72C136%2090%20125%20102%20108%20102C91%20102%2080%2090%2080%2072Z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E" width="210" height="210" alt="Símbolo da UNIDEV">
+  </section>
 </main>
-<nav aria-label="Navegação dos slides"><span id="position" aria-live="polite"></span><div><button type="button" id="prev" aria-label="Slide anterior">←</button> <button type="button" id="next" aria-label="Próximo slide">→</button> <a class="slide-download" href="./05-encerramento.html" download="05-encerramento.html">Baixar</a></div></nav>
+<nav aria-label="Navegação dos slides">
+  <div class="nav-label"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22210%22%20height%3D%22210%22%20viewBox%3D%220%200%20210%20210%22%20role%3D%22img%22%20aria-labelledby%3D%22titulo%22%3E%3Ctitle%20id%3D%22titulo%22%3EUNIDEV%20%E2%80%94%20simbolo%20fundo-escuro%3C%2Ftitle%3E%3Cg%20id%3D%22simbolo%22%3E%3Cg%20transform%3D%22translate(-3%2041)%22%3E%3Cdefs%3E%3CclipPath%20id%3D%22acento-1%22%3E%3Crect%20x%3D%22143%22%20y%3D%220%22%20width%3D%2265%22%20height%3D%22150%22%2F%3E%3C%2FclipPath%3E%3C%2Fdefs%3E%3Cpath%20fill%3D%22%231AB6E8%22%20fill-rule%3D%22evenodd%22%20d%3D%22M15%2070%2059%2026%2077%2044%2077%2034H139V44L157%2026%20201%2070%20157%20114%20139%2096V107H77V96L59%20114Z%20M45%2070%2068%2048V92Z%20M171%2070%20148%2048V92Z%20M80%2047H94V72C94%2082%2099%2088%20108%2088C117%2088%20122%2082%20122%2072V47H136V72C136%2090%20125%20102%20108%20102C91%20102%2080%2090%2080%2072Z%22%2F%3E%3Cg%20clip-path%3D%22url(%23acento-1)%22%3E%3Cpath%20fill%3D%22%236C5CE7%22%20fill-rule%3D%22evenodd%22%20d%3D%22M15%2070%2059%2026%2077%2044%2077%2034H139V44L157%2026%20201%2070%20157%20114%20139%2096V107H77V96L59%20114Z%20M45%2070%2068%2048V92Z%20M171%2070%20148%2048V92Z%20M80%2047H94V72C94%2082%2099%2088%20108%2088C117%2088%20122%2082%20122%2072V47H136V72C136%2090%20125%20102%20108%20102C91%20102%2080%2090%2080%2072Z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E" width="32" height="32" alt=""><span id="position" aria-live="polite"></span></div>
+  <div class="controls">
+    <button type="button" id="prev" aria-label="Slide anterior">←</button>
+    <button type="button" id="next" aria-label="Próximo slide">→</button>
+    <a class="slide-download" href="./05-encerramento.html" download="05-encerramento.html">Baixar</a>
+  </div>
+</nav>
 <script>
 const slides = [...document.querySelectorAll('main > section')];
 const previous = document.querySelector('#prev');
